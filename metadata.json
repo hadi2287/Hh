@@ -1,0 +1,6 @@
+{
+  "name": "طراحی سه‌بعدی منزل | Architectural Studio",
+  "description": "شبیه‌سازی سه‌بعدی و واقع‌گرایانه نقشه منزل با قابلیت تغییر مدل کابینت آشپزخانه، مبلمان و شیرآلات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
